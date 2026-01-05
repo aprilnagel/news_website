@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pulse Daily – News Magazine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-hero">
+      <a href="#" class="logo">Pulse Daily</a>
+      <p class="tagline">Stories that actually matter today.</p>
+    </div>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+        ☰
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="#top-stories">Top Stories</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false">Categories</button>
+          <ul class="dropdown-menu">
+            <li><a href="#culture">Culture</a></li>
+            <li><a href="#tech">Tech</a></li>
+            <li><a href="#world">World</a></li>
+          </ul>
+        </li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+
+      <form class="nav-search" role="search" aria-label="Site search">
+        <label class="visually-hidden" for="search-input">Search articles</label>
+        <input id="search-input" type="search" placeholder="Search…">
+        <button type="submit">Go</button>
+      </form>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <!-- News Grid -->
+    <section class="news-grid" id="top-stories" aria-label="Top stories">
+      <article class="card featured">
+        <img src="images/1.jpg" alt="Featured story image">
+        <div class="card-content">
+          <h2 class="card-title">Inside the Silent Cities</h2>
+          <p class="card-meta">By Alex Rivera · Jan 4, 2026 · World</p>
+          <p class="card-excerpt">
+            As streets empty and lights dim, cities are quietly rewriting their futures behind closed doors…
+          </p>
+        </div>
+      </article>
+
+      <article class="card horizontal">
+        <img src="images/2.jpg" alt="">
+        <div class="card-content">
+          <h3 class="card-title">The New Night Shift Economy</h3>
+          <p class="card-meta">By Casey Lin · Business</p>
+          <p class="card-excerpt">More people are working while the world sleeps—by choice.</p>
+        </div>
+      </article>
+
+      <article class="card vertical">
+        <img src="images/3news.jpg" alt="">
+        <div class="card-content">
+          <h3 class="card-title">Designing Calm Interfaces</h3>
+          <p class="card-meta">By Morgan Hale · Tech</p>
+        </div>
+      </article>
+
+      <article class="card standard">
+        <img src="images/4.jpg" alt="">
+        <div class="card-content">
+          <h3 class="card-title">How Bookstores Fought Back</h3>
+          <p class="card-meta">By Jamie Park · Culture</p>
+        </div>
+      </article>
+
+      <article class="card standard">
+        <img src="images/5.jpg" alt="">
+        <div class="card-content">
+          <h3 class="card-title">Micro-communities, Big Impact</h3>
+          <p class="card-meta">By Drew Ellis · Society</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Sidebar -->
+    
+    <aside class="sidebar" aria-label="Sidebar">
+    <section class="sidebar-block trending">
+        <h2 class="sidebar-title">Trending</h2>
+        <ol class="trending-list">
+        <li><a href="#">Why everyone is ghosting group chats</a></li>
+        <li><a href="#">The rise of offline weekends</a></li>
+        <li><a href="#">Can cities be cozy?</a></li>
+        </ol>
+    </section>
+
+
+    <section class="sidebar-block" id="newsletter">
+        <h2 class="sidebar-title">Newsletter</h2>
+        <p>Get the most thoughtful stories, once a week.</p>
+        <form class="newsletter-form">
+        <label class="visually-hidden" for="email">Email address</label>
+        <input type="email" id="email" placeholder="you@example.com" required>
+        <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <section class="sidebar-block social">
+        <h2 class="sidebar-title">Stay Connected</h2>
+        <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">X</a>
+        <a href="#">RSS</a>
+        </div>
+    </section>
+    </aside>
+    
+
+    <!-- Category Sections -->
+    <section class="category-section" id="culture" aria-labelledby="culture-heading">
+      <h2 id="culture-heading">Culture</h2>
+      <div class="category-grid">
+        <article class="category-card">
+          <img src="images/6.jpg" alt="">
+          <div>
+            <h3>Late-night readers club</h3>
+            <p>Why more people are trading parties for pages.</p>
+          </div>
+        </article>
+        <article class="category-card">
+          <img src="images/7.jpg" alt="">
+          <div>
+            <h3>Analog rituals, digital lives</h3>
+            <p>Balancing candles, notebooks, and notification dots.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category-section" id="tech" aria-labelledby="tech-heading">
+      <h2 id="tech-heading">Tech</h2>
+      <div class="category-grid">
+        <article class="category-card">
+          <img src="images/8.jpg" alt="">
+          <div>
+            <h3>Soft interfaces for hard days</h3>
+            <p>Designing apps that feel like a deep breath.</p>
+          </div>
+        </article>
+        <article class="category-card">
+          <img src="images/9.jpg" alt="">
+          <div>
+            <h3>Small tools, big impact</h3>
+            <p>The quiet power of well-crafted utilities.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="category-section" id="world" aria-labelledby="world-heading">
+      <h2 id="world-heading">World</h2>
+      <div class="category-grid">
+        <article class="category-card">
+          <img src="images/10.jpg" alt="">
+          <div>
+            <h3>Cities learning to listen</h3>
+            <p>How communities are redesigning public spaces.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section>
+        <h2 class="footer-heading">About</h2>
+        <p>Independent digital magazine exploring how we live, work, and feel.</p>
+      </section>
+      <section>
+        <h2 class="footer-heading">Contact</h2>
+        <ul>
+          <li><a href="#">Contact form</a></li>
+          <li><a href="#">Pitch a story</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="footer-heading">Sections</h2>
+        <ul>
+          <li><a href="#culture">Culture</a></li>
+          <li><a href="#tech">Tech</a></li>
+          <li><a href="#world">World</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pulse Daily. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
